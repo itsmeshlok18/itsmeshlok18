@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Shlok 👋
 
-<!--
-**itsmeshlok18/itsmeshlok18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Class 11 Student | Aspiring Software Developer  
+💻 Java Developer | Learning Python  
+🧠 Interested in AI, Math & Physics (Thermodynamics)
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Java (OOP, Data Structures)
+- Problem Solving
+- Basic Graphic Designing & Video Editing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projects
+- Java Simulator Applications
+- Mini Games (Java)
+- Task Management System
+- Calculator App
+
+## 📈 Currently Learning
+- Python
+- Advanced Programming Concepts
+- New AI Tools
+
+## 📫 Contact
+Email: shlokkumar67890@gmail.com
